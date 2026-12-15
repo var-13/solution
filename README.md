@@ -1,0 +1,2 @@
+# solution
+Given a string containing just the characters
